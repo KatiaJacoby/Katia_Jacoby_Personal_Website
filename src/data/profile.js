@@ -15,7 +15,7 @@ export const profile = {
   roles: ['builder', 'student', 'tinkerer', 'problem-solver', 'vibe coder'],
 
   bio: [
-    "Hi! I'm Katia. Right now I'm studying computer science at UC Berkeley, but I'm originally from Ohio. I build backend and infrastructure systems, most recently at Tesla and Google, and I'm looking for software engineering internships for Summer 2027.",
+    "Hi! I'm Katia. Right now I'm studying computer science at UC Berkeley, but I'm originally from Ohio. I build backend and infrastructure systems, most recently at Tesla and Google, and I'm looking for technical internships for Summer 2027.",
   ],
 
   // `org` is appended to the end of the line
